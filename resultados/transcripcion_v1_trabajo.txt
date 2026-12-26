@@ -1,0 +1,31 @@
+# Transcripción v1 de la parte de trabajo: f. 68r, primeras siete líneas del 68v y f. 69r. BNE, Mss/2364.
+# Un carácter por signo (la forma de cada uno, en analisis/tabla_1632.py). Espacio: separación que se ve en el papel.
+# [..] tachado en el original · {..} castellano corriente · 'marca alta detrás del signo · % corte por el pliegue
+68r.01 [i= 7a=lqdpyebra] r+7iEac p+
+68r.02 bql+=la a= +=Ey=+ +siqa= palr+
+68r.03 l+gy q la=7y oyr pyebra ga bqa=
+68r.04 q +faEly + aco+='+ Eyey oyr d+
+68r.05 e+qyr o+rla cy= dyc ga +s'd'+ =+
+68r.06 Eqy= acErqba +i= pare+=y ciqy
+68r.07 s'acl+ a= iqa=+ eq Eyefqga=la
+68r.08 ga sia= ad aeoar+gyr p+Ea E+ig+d
+68r.09 q ca p+ cariqgy a= dab+=la o+r+
+68r.10 s'ea gacEqfra q da+ d+ E+rl+ ac
+68r.11 l+c o+d+br+c lr+giEqg+c ga
+68r.12 ql+dq+=y
+68r.13 ad ylry gq+ d'+7y + acla oiar
+68r.14 ly i= fr+=Eac d'+e+gy eycqir
+68r.15 caEpac Ey= i=+ l+rl+=+ a=s'p+
+68v.01 ia=qgy gacga Ey=cl+=lq=yo%
+68v.02 a= {36} gq+c acl+ p+Eqa=gy d+
+68v.03 si+ra=la=+ a= ad d+E+raly
+68v.04 gacga gy=ga ea aebqy + d'+e+
+68v.05 +eq q + ylry 7a=lqdpyebra r+
+68v.06 Eac o+r+ gaEqr=yc s'siara ae%
+68v.07 dia7y i=+ b+rE+ + r+7iE+ Ey= g%
+69r.01 Ey7ar +d7i=y
+69r.02 {Vem.a mire lo que quiere que} qy da gq7+ oyrs' a=lra
+69r.03 l+=ly cydy da acErqby s'=y ciad
+69r.04 la ga d+ e+=y d+ od+lqE+ q s'ory
+69r.05 Eira gaca=lr+='+rda q c+E+rda
+69r.06 ad fr+=Eac si+=ly oigqara
