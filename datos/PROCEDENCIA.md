@@ -8,12 +8,12 @@
 
 | Archivo | Imagen | Folios (izq. / dcha.) | Contenido | Bytes | Dimensiones (px) | Hora | SHA-256 |
 |:---|:---:|:---:|:---|:---:|:---:|:---:|:---|
-| `raw/bne_mss2364_img78.pdf` | 78 | 66v (impreso) / 67r | Al cardenal Borja, Maastricht, agosto de 1632, en claro; un pasaje breve tachado, con nota al margen | 391,522 | 2390 × 1796 | 14:20 | `33b794f93035cc46170745016b6bdb5b57923f14c65f7883db3e42cfe7f6c5c3` |
-| `raw/bne_mss2364_img79.pdf` | 79 | 67v (en blanco) / 68r | Siruela al cardenal Borja, Luxemburgo, 4 de junio de 1632: principio en claro y cifra | 276,503 | 2390 × 1796 | 14:22 | `be558e325add4cebf13afac322c5a878195fe702ef5229e56a31cdf4d6ce060d` |
-| `raw/bne_mss2364_img80.pdf` | 80 | 68v / 69r | Cifra; final en claro, fecha y firma | 309,099 | 2390 × 1796 | 14:23 | `46be10434f7b12f23b1bc94fe8f9acc8a3c14d1249f5411c3b1fc316f89f02f0` |
-| `raw/bne_mss2364_img83.pdf` | 83 | 71v (en blanco) / 72r | Al cardenal Borja, 23 de julio de 1632: en claro, con un nombre en cifra y nota al margen | 280,861 | 2390 × 1796 | 14:23 | `fb13653d7a786f29f53caa5d9b2d6b4a534ca8ee79db9a8923afa50ed2dad71a` |
-| `raw/bne_mss2364_img84.pdf` | 84 | 72v / 73r (en blanco) | Final de la anterior: Viena, fecha y firma | 238,816 | 2390 × 1796 | 14:24 | `5b1a10b779e0c156548569afe60ea7cbdf2943acbbed1b2d975a6dab3df846f7` |
-| `raw/bne_mss2364_img85.pdf` | 85 | 73v (anotación al dorso) / 74r | Dorso, «C. de Siruela» / hoja de avisos en claro, 14 de julio | 244,504 | 2390 × 1796 | 14:24 | `1bd4ee65d357ee4243381a79e3427fc06d4bba5bbd1fbc48d462ed495ce3c01d` |
+| `raw/bne_mss2364_img78.pdf` | 78 | 66v (impreso) / 67r | Al cardenal Borja, Maastricht, agosto de 1632, en claro; un pasaje breve tachado, con nota al margen | 391.522 | 2390 × 1796 | 14:20 | `33b794f93035cc46170745016b6bdb5b57923f14c65f7883db3e42cfe7f6c5c3` |
+| `raw/bne_mss2364_img79.pdf` | 79 | 67v (en blanco) / 68r | Siruela al cardenal Borja, Luxemburgo, 4 de junio de 1632: principio en claro y cifra | 276.503 | 2390 × 1796 | 14:22 | `be558e325add4cebf13afac322c5a878195fe702ef5229e56a31cdf4d6ce060d` |
+| `raw/bne_mss2364_img80.pdf` | 80 | 68v / 69r | Cifra; final en claro, fecha y firma | 309.099 | 2390 × 1796 | 14:23 | `46be10434f7b12f23b1bc94fe8f9acc8a3c14d1249f5411c3b1fc316f89f02f0` |
+| `raw/bne_mss2364_img83.pdf` | 83 | 71v (en blanco) / 72r | Al cardenal Borja, 23 de julio de 1632: en claro, con un nombre en cifra y nota al margen | 280.861 | 2390 × 1796 | 14:23 | `fb13653d7a786f29f53caa5d9b2d6b4a534ca8ee79db9a8923afa50ed2dad71a` |
+| `raw/bne_mss2364_img84.pdf` | 84 | 72v / 73r (en blanco) | Final de la anterior: Viena, fecha y firma | 238.816 | 2390 × 1796 | 14:24 | `5b1a10b779e0c156548569afe60ea7cbdf2943acbbed1b2d975a6dab3df846f7` |
+| `raw/bne_mss2364_img85.pdf` | 85 | 73v (anotación al dorso) / 74r | Dorso, «C. de Siruela» / hoja de avisos en claro, 14 de julio | 244.504 | 2390 × 1796 | 14:24 | `1bd4ee65d357ee4243381a79e3427fc06d4bba5bbd1fbc48d462ed495ce3c01d` |
 
 **Comprobado:** cada PDF tiene una página con la fotografía y un rótulo pequeño de la BNE; la fotografía se ha extraído sin cambios en `derivados/imgN.jpeg`; no hay repetidos.
 **Inferido:** los folios de la izquierda, por la foliación de los rectos. La autoría viene del inventario y de la anotación del f. 73v.
