@@ -74,6 +74,8 @@ If Your Eminence thinks this worth reporting to the Count of Monterrey, please t
 good zeal can be the cause of my tiring you with what perhaps is already known there. But at least I know that the person is a safe means for whatever one may wish to do, and that nobody there will have heard of him. There is no news of importance
 here. May Our Lord keep the most eminent and most reverend person of Your Eminence, as I desire. Laxenburg, 4 June 1632.
 
+Most Eminent and Most Reverend Lord, Your Eminence's hand is kissed by Your Eminence's greatest servant, [signature]
+
 ## Doubts
 
 | Note | Passage | What is on the paper | Certainty |

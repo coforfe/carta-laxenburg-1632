@@ -17,3 +17,8 @@
 
 **Comprobado:** cada PDF tiene una página con la fotografía y un rótulo pequeño de la BNE; la fotografía se ha extraído sin cambios en `derivados/imgN.jpeg`; no hay repetidos.
 **Inferido:** los folios de la izquierda, por la foliación de los rectos. La autoría viene del inventario y de la anotación del f. 73v.
+
+## Texto de comparación
+
+- `datos/referencia/pg2000_es_quijote.txt`: Cervantes, *Don Quijote*, Project Gutenberg (https://www.gutenberg.org/cache/epub/2000/pg2000.txt). Copiado el 2026-12-26 de un proyecto hermano, sin descarga nueva. Solo se usa para medir si un texto suena a castellano.
+  SHA-256: `8a3738c61aa507f2319fad526a886c2de74c17c7ba1d64726c53d3591fa62321`.
