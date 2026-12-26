@@ -1,0 +1,19 @@
+{
+ "signos": 538,
+ "sin_valor": {
+  "x": 1,
+  "J": 1,
+  "z": 1
+ },
+ "marcas_sin_valor": 4,
+ "naturalidad": -0.977,
+ "barajadas_mejor": -1.636,
+ "barajadas_media": -1.775,
+ "control_quijote": [
+  -1.045,
+  -0.893,
+  -0.786
+ ],
+ "palabras": "55/82",
+ "palabras_barajadas_mejor": 0.11
+}
