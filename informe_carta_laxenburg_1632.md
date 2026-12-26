@@ -72,13 +72,16 @@ Puntuación, tildes y palabras separadas, nuestras. Entre corchetes, lo que tapa
 > año, las cuales sirvan de l[le]var cartas a Raguza cada 15 d[ías]; y que en Raguza la busquen 12 correos que desde allí lleve[n] las dichas cartas a Constantinopla. De es[to] y de otras particularidades que
 > n[os] ha dicho se saca que no deben de f[al]tar máquinas, porque añade no s[é] qué de la armada turquesca, y ha [en]viado desde aquí muchas cartas de su rey para el papa y su emb[a]jador en Roma.»
 >
-> Cosas son que por junto nadie [las] ignora, pero quizá convendr[á] hacer alguna diligencia para saber más en particular lo que [pa]sa; y teniendo, como podré [?], tener por medio de esta person[a] noticia de
+> Cosas son que por junto nadie [las] ignora, pero quizá convendr[á] hacer alguna diligencia para saber más en particular lo que [pa]sa; y teniendo como podré m[an]tener por medio de esta person[a] noticia de
 > cómo y cuándo pa[r]ten estos despachos, no ser[á] dificultoso, en mar o en tier[ra], coger alguno. *Vuestra Eminencia mire lo que quiere que* yo le diga, porque entretanto sólo le escribo que no suelte de la
 > mano la plática, y que procure desentrañarle y sacarle [al] francés cuanto pudiere.
 
 - **Dónde acaba la cita del italiano** no está marcado en el papel: es interpretación nuestra.
 - **El confidente** de Ancona puede ser el Juan Sturani de la carta de julio, y el «hermano» de Viena, el que allí le advierte de un peligro (inferido).
 - **«Aquí otras dos»:** tras «aqu» el pliegue tapa el final.
+
+- **Matteo Sturani**, ragusano, sirvió desde 1624 en la correspondencia secreta del emperador con Constantinopla (Szabados, 2023). Puede ser el hermano de Viena (inferido, probable). No hay fuente que lo diga.
+- La lectura comentada, en [español](lectura_carta_laxenburg_1632.md) y en [inglés](lectura_carta_laxenburg_1632.en.md).
 
 ## Lecturas anteriores
 
