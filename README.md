@@ -6,7 +6,7 @@
 
 > **Status: the key has been found and the whole letter can be read.** The key was recovered from one part of the letter and tested on another that had been set aside. Some words hidden in the fold of the book remain. It still needs to be checked by an expert. [Here is the reading](lectura_carta_laxenburg_1632.en.md).
 
-**Go to:** [What it says](#what-the-letter-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [Next](#next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
+**Go to:** [Context and people](#historical-context-and-people) · [What it says](#what-the-letter-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [Next](#next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
 
@@ -38,6 +38,43 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 **The place.** The Library's inventory and Cyphersolver say Luxembourg. The paper says "Laxemburg": it is Laxenburg, an imperial residence near Vienna (inferred). The letter speaks of being with the emperor, and the next one is from Vienna.
 
 It is a sister project of the London letters of [1687](https://github.com/coforfe/carta-londres-1687) and [1624](https://github.com/coforfe/carta-londres-1624), those of 1575 from [Paris](https://github.com/coforfe/carta-paris-1575) and to the [Duke of Gandía](https://github.com/coforfe/carta-gandia-1575), the one from [Rome of 1573](https://github.com/coforfe/carta-roma-1573) and the [letters of Charles V of 1530](https://github.com/coforfe/cartas-carlosv-1530).
+
+<!-- contexto -->
+## Historical context and people
+
+**Why it was written.** It was the Thirty Years' War. The King of Sweden, an ally of France, had reached southern Germany, and the Emperor, Philip IV's kinsman and ally, was in trouble. In March, Cardinal Borja had publicly reproached Pope Urban VIII for not helping the Catholic cause.
+
+**What was worrying them.** That France, the Turkish sultan and perhaps the pope might be coming to terms behind the Habsburgs' back. The Frenchman talks of the Turkish fleet and has sent many letters from his king to Rome. With an informant on the inside, writes Siruela, “it will not be difficult, by sea or by land, to seize one”.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Cardenal_Gaspar_de_Borja_y_Velasco.JPG"><img src="docs/img/retratos/1632_cardenal_borja.jpg" width="110" alt="Portrait of Cardinal Borja"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco">Cardinal Borja</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg"><img src="docs/img/retratos/1632_fernando_ii.jpg" width="110" alt="Portrait of Ferdinand II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Ferdinand_II,_Holy_Roman_Emperor">Ferdinand II</a></b><br>Emperor</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Pietro_da_Cortona_-_Portrait_of_Urban_VIII_(ca._1624-1627)_-_Google_Art_Project_-_edited.jpg"><img src="docs/img/retratos/1632_urbano_viii.jpg" width="110" alt="Portrait of Urban VIII"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Pope_Urban_VIII">Urban VIII</a></b><br>the pope</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:LouisXIII.jpg"><img src="docs/img/retratos/1632_luis_xiii.jpg" width="110" alt="Portrait of Louis XIII"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Louis_XIII">Louis XIII</a></b><br>King of France</sub></td>
+</tr>
+</table>
+
+- *Writer:* the **[Count of Siruela](https://es.wikipedia.org/wiki/Condado_de_Siruela)** (the title, in Spanish), probably Juan Velasco de la Cueva.
+- *Recipient:* **[Cardinal Gaspar de Borja](https://en.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco)**, Spain's ambassador to the pope.
+- *Mentioned:* “**Monsieur Seches**”, the Frenchman, unidentified; two brothers from Ragusa (today Dubrovnik), one in Ancona, whom another letter calls **Juan Sturani**, and one in Vienna; **[Emperor Ferdinand II](https://en.wikipedia.org/wiki/Ferdinand_II,_Holy_Roman_Emperor)**; the **[Count of Monterrey](https://en.wikipedia.org/wiki/Manuel_de_Acevedo_y_Z%C3%BA%C3%B1iga)**, Viceroy of Naples; the **[pope](https://en.wikipedia.org/wiki/Pope_Urban_VIII)** and the **[King of France](https://en.wikipedia.org/wiki/Louis_XIII)**, Louis XIII.
+
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
+
+- **Cardinal Borja:** after Velázquez, about 1643. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cardenal_Gaspar_de_Borja_y_Velasco.JPG)
+- **Ferdinand II:** anonymous, 1614. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg)
+- **Urban VIII:** Pietro da Cortona, about 1624-1627. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pietro_da_Cortona_-_Portrait_of_Urban_VIII_%28ca._1624-1627%29_-_Google_Art_Project_-_edited.jpg)
+- **Louis XIII:** Philippe de Champaigne, between 1622 and 1639. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LouisXIII.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## What the letter says, in Spanish and English
 
@@ -209,3 +246,4 @@ The analyses were written and run with the help of Claude (Anthropic) as a progr
 - **Code** (`analisis/`): [MIT](LICENSE).
 - **Reports, texts, figures and results:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Photographs:** Biblioteca Nacional de España, CC BY 4.0.
+- **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).

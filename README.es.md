@@ -6,7 +6,7 @@
 
 > **Estado: la clave está encontrada y la carta se lee entera.** La clave se sacó de una parte de la carta y se comprobó en otra guardada aparte. Quedan algunas palabras tapadas por el pliegue del libro. Falta que la revise una persona experta. [Aquí está la lectura](lectura_carta_laxenburg_1632.md).
 
-**Ir a:** [Qué dice](#qué-dice-la-carta-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dice](#qué-dice-la-carta-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
@@ -38,6 +38,43 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 **El lugar.** El inventario de la Biblioteca y Cyphersolver dicen Luxemburgo. El papel dice «Laxemburg»: es Laxenburg, residencia imperial junto a Viena (inferido). La carta habla de estar con el emperador, y la siguiente es de Viena.
 
 Es un proyecto hermano de las cartas de Londres de [1687](https://github.com/coforfe/carta-londres-1687) y [1624](https://github.com/coforfe/carta-londres-1624), de las de 1575 de [París](https://github.com/coforfe/carta-paris-1575) y del [duque de Gandía](https://github.com/coforfe/carta-gandia-1575), de la de [Roma de 1573](https://github.com/coforfe/carta-roma-1573) y de las [cartas de Carlos V de 1530](https://github.com/coforfe/cartas-carlosv-1530).
+
+<!-- contexto -->
+## Contexto histórico y personajes
+
+**Por qué se escribió.** Era la guerra de los Treinta Años. El rey de Suecia, aliado de Francia, había llegado al sur de Alemania, y el Emperador, pariente y aliado de Felipe IV, estaba en apuros. En marzo, el cardenal Borja había reprochado en público al papa Urbano VIII que no ayudara a la causa católica.
+
+**Qué preocupaba.** Que Francia, el sultán turco y quizá el papa se entendieran a espaldas de los Austrias. El francés habla de la armada turca y ha enviado muchas cartas de su rey para Roma. Con un informador dentro, escribe Siruela, «no será dificultoso, en mar u en tierra, coger alguno».
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Cardenal_Gaspar_de_Borja_y_Velasco.JPG"><img src="docs/img/retratos/1632_cardenal_borja.jpg" width="110" alt="Retrato de El cardenal Borja"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco">El cardenal Borja</a></b><br>recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg"><img src="docs/img/retratos/1632_fernando_ii.jpg" width="110" alt="Retrato de Fernando II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Fernando_II_del_Sacro_Imperio_Romano_Germ%C3%A1nico">Fernando II</a></b><br>emperador</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Pietro_da_Cortona_-_Portrait_of_Urban_VIII_(ca._1624-1627)_-_Google_Art_Project_-_edited.jpg"><img src="docs/img/retratos/1632_urbano_viii.jpg" width="110" alt="Retrato de Urbano VIII"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Urbano_VIII">Urbano VIII</a></b><br>el papa</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:LouisXIII.jpg"><img src="docs/img/retratos/1632_luis_xiii.jpg" width="110" alt="Retrato de Luis XIII"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Luis_XIII_de_Francia">Luis XIII</a></b><br>rey de Francia</sub></td>
+</tr>
+</table>
+
+- *Escribe:* el **[conde de Siruela](https://es.wikipedia.org/wiki/Condado_de_Siruela)** (el título), probablemente Juan Velasco de la Cueva.
+- *Recibe:* el **[cardenal Gaspar de Borja](https://es.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco)**, embajador de España ante el papa.
+- *Se menciona a:* «**mosiur Seches**», el francés, sin identificar; dos hermanos de Ragusa (hoy Dubrovnik), uno en Ancona, que otra carta llama **Juan Sturani**, y otro en Viena; el **[emperador Fernando II](https://es.wikipedia.org/wiki/Fernando_II_del_Sacro_Imperio_Romano_Germ%C3%A1nico)**; el **[conde de Monterrey](https://es.wikipedia.org/wiki/Manuel_de_Acevedo_y_Z%C3%BA%C3%B1iga)**, virrey de Nápoles; el **[papa](https://es.wikipedia.org/wiki/Urbano_VIII)** y el **[rey de Francia](https://es.wikipedia.org/wiki/Luis_XIII_de_Francia)**, Luis XIII.
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **El cardenal Borja:** según Velázquez, hacia 1643. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cardenal_Gaspar_de_Borja_y_Velasco.JPG)
+- **Fernando II:** anónimo, 1614. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg)
+- **Urbano VIII:** Pietro da Cortona, hacia 1624-1627. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pietro_da_Cortona_-_Portrait_of_Urban_VIII_%28ca._1624-1627%29_-_Google_Art_Project_-_edited.jpg)
+- **Luis XIII:** Philippe de Champaigne, entre 1622 y 1639. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LouisXIII.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## Qué dice la carta, en español y en inglés
 
@@ -209,3 +246,4 @@ Los análisis se escribieron y ejecutaron con ayuda de Claude (Anthropic) como a
 - **Código** (`analisis/`): [MIT](LICENSE).
 - **Informes, textos, figuras y resultados:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Fotografías:** Biblioteca Nacional de España, CC BY 4.0.
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).
