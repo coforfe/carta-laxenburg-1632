@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1530-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1632).
+**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1632).
 
 > **Estado: la clave está encontrada y la carta se lee entera.** La clave se sacó de una parte de la carta y se comprobó en otra guardada aparte. Quedan algunas palabras tapadas por el pliegue del libro. Falta que la revise una persona experta. [Aquí está la lectura](lectura_carta_laxenburg_1632.md).
 
