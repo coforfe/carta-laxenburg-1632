@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It gathers all the letters in historical order, with [the context and the people of this one](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1632).
+**Part of the series [Letters in cipher, 1523-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It gathers all the letters in historical order, with [the context and the people of this one](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1632).
 
 > **Status: the key has been found and the whole letter can be read.** The key was recovered from one part of the letter and tested on another that had been set aside. Some words hidden in the fold of the book remain. It still needs to be checked by an expert. [Here is the reading](lectura_carta_laxenburg_1632.en.md).
 
